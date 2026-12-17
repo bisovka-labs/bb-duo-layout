@@ -1,0 +1,33 @@
+{
+  "name": "bb-plugin-duo-layout",
+  "version": "0.5.1",
+  "type": "module",
+  "author": "Eugene Bisovka",
+  "engines": {
+    "bb": ">=0.46",
+    "bbPluginSdk": ">=0.6.37"
+  },
+  "bb": {
+    "name": "Duo Layout",
+    "description": "bb на iPhone Duo во всех четырёх положениях: кнопки под большой палец у края экрана, пропорции как в новом Telegram, «назад» с числом непрочитанных. На маке и обычном iPhone вид не меняется.",
+    "branding": {
+      "icon": "TabletSmartphone"
+    },
+    "server": "./server.ts",
+    "app": "./app.ts",
+    "skills": []
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.49",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "contributors": [
+    "mprilepov (https://github.com/mprilepov)"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bisovka-labs/bb-duo-layout.git"
+  }
+}
